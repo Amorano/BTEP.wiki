@@ -1,4 +1,4 @@
-<h1>BEAR</h1>
+<h1>BEAR [116]</h1>
 
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/bear/bear-00015-2256475086.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/bear/bear-00015-2256475086.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/bear/bear-00066-1016037239.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/bear/bear-00066-1016037239.png)
@@ -118,7 +118,7 @@
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/bear/bear-03714-4211797172.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/bear/bear-03714-4211797172.png)
 
 
-<h1>BULLET</h1>
+<h1>BULLET [104]</h1>
 
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/bullet/bullet-00076-1016037239.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/bullet/bullet-00076-1016037239.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/bullet/bullet-00396-4211797154.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/bullet/bullet-00396-4211797154.png)
@@ -226,7 +226,7 @@
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/bullet/bullet-03815-4211797173.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/bullet/bullet-03815-4211797173.png)
 
 
-<h1>CAT</h1>
+<h1>CAT [87]</h1>
 
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/cat/cat-00058-1016037239.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/cat/cat-00058-1016037239.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/cat/cat-00217-4211797155.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/cat/cat-00217-4211797155.png)
@@ -317,7 +317,7 @@
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/cat/cat-03633-4211797171.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/cat/cat-03633-4211797171.png)
 
 
-<h1>DINOSAUR</h1>
+<h1>DINOSAUR [101]</h1>
 
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/dinosaur/dinosaur-00068-1016037239.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/dinosaur/dinosaur-00068-1016037239.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/dinosaur/dinosaur-00147-1553692075.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/dinosaur/dinosaur-00147-1553692075.png)
@@ -422,7 +422,7 @@
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/dinosaur/dinosaur-03733-4211797171.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/dinosaur/dinosaur-03733-4211797171.png)
 
 
-<h1>DOG</h1>
+<h1>DOG [94]</h1>
 
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/dog/dog-00060-1016037239.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/dog/dog-00060-1016037239.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/dog/dog-00061-1016037240.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/dog/dog-00061-1016037240.png)
@@ -520,7 +520,7 @@
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/dog/dog-03652-4211797170.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/dog/dog-03652-4211797170.png)
 
 
-<h1>EAGLE</h1>
+<h1>EAGLE [18]</h1>
 
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/eagle/eagle-00003-2349578720.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/eagle/eagle-00003-2349578720.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/eagle/eagle-00006-2349578723.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/eagle/eagle-00006-2349578723.png)
@@ -542,7 +542,7 @@
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/eagle/eagle-00541-713038600.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/eagle/eagle-00541-713038600.png)
 
 
-<h1>EYEBALL</h1>
+<h1>EYEBALL [189]</h1>
 
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/eyeball/eyeball-00000-2244784696.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/eyeball/eyeball-00000-2244784696.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/eyeball/eyeball-00001-2139715533.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/eyeball/eyeball-00001-2139715533.png)
@@ -559,13 +559,11 @@
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/eyeball/eyeball-00029-3024432022.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/eyeball/eyeball-00029-3024432022.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/eyeball/eyeball-00030-3024432023.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/eyeball/eyeball-00030-3024432023.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/eyeball/eyeball-00032-3024432025.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/eyeball/eyeball-00032-3024432025.png)
-[<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/eyeball/eyeball-00032-3208976397.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/eyeball/eyeball-00032-3208976397.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/eyeball/eyeball-00033-3024432026.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/eyeball/eyeball-00033-3024432026.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/eyeball/eyeball-00035-3024432028.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/eyeball/eyeball-00035-3024432028.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/eyeball/eyeball-00036-3024432029.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/eyeball/eyeball-00036-3024432029.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/eyeball/eyeball-00037-3024432030.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/eyeball/eyeball-00037-3024432030.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/eyeball/eyeball-00038-3024432031.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/eyeball/eyeball-00038-3024432031.png)
-[<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/eyeball/eyeball-00038-3208976397.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/eyeball/eyeball-00038-3208976397.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/eyeball/eyeball-00040-3024432033.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/eyeball/eyeball-00040-3024432033.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/eyeball/eyeball-00041-3024432034.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/eyeball/eyeball-00041-3024432034.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/eyeball/eyeball-00042-3024432035.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/eyeball/eyeball-00042-3024432035.png)
@@ -590,7 +588,6 @@
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/eyeball/eyeball-00113-4211797171.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/eyeball/eyeball-00113-4211797171.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/eyeball/eyeball-00114-4211797172.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/eyeball/eyeball-00114-4211797172.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/eyeball/eyeball-00115-4211797173.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/eyeball/eyeball-00115-4211797173.png)
-[<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/eyeball/eyeball-00119-2569992840.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/eyeball/eyeball-00119-2569992840.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/eyeball/eyeball-00122-3241527272.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/eyeball/eyeball-00122-3241527272.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/eyeball/eyeball-00125-647751491.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/eyeball/eyeball-00125-647751491.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/eyeball/eyeball-00128-2908406078.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/eyeball/eyeball-00128-2908406078.png)
@@ -738,7 +735,7 @@
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/eyeball/eyeball-03855-4211797173.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/eyeball/eyeball-03855-4211797173.png)
 
 
-<h1>FALCON</h1>
+<h1>FALCON [13]</h1>
 
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/falcon/falcon-00011-3910354925.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/falcon/falcon-00011-3910354925.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/falcon/falcon-00013-2642612467.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/falcon/falcon-00013-2642612467.png)
@@ -755,13 +752,13 @@
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/falcon/falcon-00273-3586365636.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/falcon/falcon-00273-3586365636.png)
 
 
-<h1>FISH</h1>
+<h1>FISH [2]</h1>
 
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/fish/fish-00190-2122075837.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/fish/fish-00190-2122075837.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/fish/fish-00231-1120283215.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/fish/fish-00231-1120283215.png)
 
 
-<h1>FOX</h1>
+<h1>FOX [106]</h1>
 
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/fox/fox-00020-2545597222.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/fox/fox-00020-2545597222.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/fox/fox-00056-1016037239.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/fox/fox-00056-1016037239.png)
@@ -871,7 +868,7 @@
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/fox/fox-03615-4211797173.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/fox/fox-03615-4211797173.png)
 
 
-<h1>LEAF</h1>
+<h1>LEAF [126]</h1>
 
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/leaf/leaf-00021-493996967.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/leaf/leaf-00021-493996967.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/leaf/leaf-00062-1016037239.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/leaf/leaf-00062-1016037239.png)
@@ -1001,7 +998,7 @@
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/leaf/leaf-03675-4211797173.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/leaf/leaf-03675-4211797173.png)
 
 
-<h1>LION</h1>
+<h1>LION [91]</h1>
 
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/lion/lion-00074-1016037239.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/lion/lion-00074-1016037239.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/lion/lion-00075-1016037240.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/lion/lion-00075-1016037240.png)
@@ -1096,7 +1093,7 @@
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/lion/lion-03795-4211797173.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/lion/lion-03795-4211797173.png)
 
 
-<h1>MECH</h1>
+<h1>MECH [111]</h1>
 
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/mech/mech-00054-1016037239.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/mech/mech-00054-1016037239.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/mech/mech-00178-4211797156.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/mech/mech-00178-4211797156.png)
@@ -1211,7 +1208,7 @@
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/mech/mech-03594-4211797172.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/mech/mech-03594-4211797172.png)
 
 
-<h1>MOON</h1>
+<h1>MOON [117]</h1>
 
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/moon/moon-00006-3074013227.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/moon/moon-00006-3074013227.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/moon/moon-00052-1016037239.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/moon/moon-00052-1016037239.png)
@@ -1332,7 +1329,7 @@
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/moon/moon-03575-4211797173.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/moon/moon-03575-4211797173.png)
 
 
-<h1>MOUNTAIN</h1>
+<h1>MOUNTAIN [156]</h1>
 
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/mountain/mountain-00035-2349578720.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/mountain/mountain-00035-2349578720.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/mountain/mountain-00036-2349578721.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/mountain/mountain-00036-2349578721.png)
@@ -1492,7 +1489,7 @@
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/mountain/mountain-03835-4211797173.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/mountain/mountain-03835-4211797173.png)
 
 
-<h1>PLANET</h1>
+<h1>PLANET [131]</h1>
 
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/planet/planet-00029-2349578722.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/planet/planet-00029-2349578722.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/planet/planet-00030-2349578723.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/planet/planet-00030-2349578723.png)
@@ -1526,14 +1523,12 @@
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/planet/planet-00464-3395647257.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/planet/planet-00464-3395647257.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/planet/planet-00465-3395647258.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/planet/planet-00465-3395647258.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/planet/planet-00466-3395647259.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/planet/planet-00466-3395647259.png)
-[<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/planet/planet-00469-3395647262.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/planet/planet-00469-3395647262.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/planet/planet-00476-4211797154.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/planet/planet-00476-4211797154.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/planet/planet-00478-4211797156.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/planet/planet-00478-4211797156.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/planet/planet-00484-4211797162.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/planet/planet-00484-4211797162.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/planet/planet-00491-4211797169.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/planet/planet-00491-4211797169.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/planet/planet-00510-2097930480.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/planet/planet-00510-2097930480.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/planet/planet-00512-2097930482.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/planet/planet-00512-2097930482.png)
-[<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/planet/planet-00513-2097930483.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/planet/planet-00513-2097930483.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/planet/planet-00514-2097930484.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/planet/planet-00514-2097930484.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/planet/planet-00517-2097930487.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/planet/planet-00517-2097930487.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/planet/planet-00559-3337958718.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/planet/planet-00559-3337958718.png)
@@ -1629,7 +1624,7 @@
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/planet/planet-03877-4211797155.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/planet/planet-03877-4211797155.png)
 
 
-<h1>RAM</h1>
+<h1>RAM [106]</h1>
 
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/ram/ram-00072-1016037239.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/ram/ram-00072-1016037239.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/ram/ram-00073-1016037240.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/ram/ram-00073-1016037240.png)
@@ -1739,7 +1734,7 @@
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/ram/ram-03774-4211797172.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/ram/ram-03774-4211797172.png)
 
 
-<h1>SHARK</h1>
+<h1>SHARK [111]</h1>
 
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/shark/shark-00019-3680252477.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/shark/shark-00019-3680252477.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/shark/shark-00064-1016037239.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/shark/shark-00064-1016037239.png)
@@ -1791,7 +1786,6 @@
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/shark/shark-01645-4211797163.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/shark/shark-01645-4211797163.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/shark/shark-01646-4211797164.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/shark/shark-01646-4211797164.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/shark/shark-01647-4211797165.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/shark/shark-01647-4211797165.png)
-[<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/shark/shark-01648-4211797166.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/shark/shark-01648-4211797166.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/shark/shark-01649-4211797167.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/shark/shark-01649-4211797167.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/shark/shark-01650-4211797168.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/shark/shark-01650-4211797168.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/shark/shark-01651-4211797169.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/shark/shark-01651-4211797169.png)
@@ -1828,7 +1822,6 @@
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/shark/shark-02661-4211797159.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/shark/shark-02661-4211797159.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/shark/shark-02662-4211797160.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/shark/shark-02662-4211797160.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/shark/shark-02665-4211797163.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/shark/shark-02665-4211797163.png)
-[<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/shark/shark-02667-4211797165.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/shark/shark-02667-4211797165.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/shark/shark-02669-4211797167.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/shark/shark-02669-4211797167.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/shark/shark-02670-4211797168.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/shark/shark-02670-4211797168.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/shark/shark-02671-4211797169.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/shark/shark-02671-4211797169.png)
@@ -1856,7 +1849,7 @@
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/shark/shark-03692-4211797170.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/shark/shark-03692-4211797170.png)
 
 
-<h1>SKULL</h1>
+<h1>SKULL [49]</h1>
 
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/skull/skull-00008-2349578717.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/skull/skull-00008-2349578717.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/skull/skull-00010-2349578719.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/skull/skull-00010-2349578719.png)
@@ -1909,17 +1902,15 @@
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/skull/skull-00548-2408698979.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/skull/skull-00548-2408698979.png)
 
 
-<h1>TANK</h1>
+<h1>TANK [23]</h1>
 
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/tank/tank-00016-2349578717.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/tank/tank-00016-2349578717.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/tank/tank-00067-2349578720.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/tank/tank-00067-2349578720.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/tank/tank-00068-2349578721.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/tank/tank-00068-2349578721.png)
-[<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/tank/tank-00069-2349578722.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/tank/tank-00069-2349578722.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/tank/tank-00070-2349578723.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/tank/tank-00070-2349578723.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/tank/tank-00117-2349578722.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/tank/tank-00117-2349578722.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/tank/tank-00161-2349578718.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/tank/tank-00161-2349578718.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/tank/tank-00165-2349578722.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/tank/tank-00165-2349578722.png)
-[<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/tank/tank-00166-2349578723.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/tank/tank-00166-2349578723.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/tank/tank-00167-2349578724.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/tank/tank-00167-2349578724.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/tank/tank-00338-1333690159.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/tank/tank-00338-1333690159.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/tank/tank-00350-1374534472.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/tank/tank-00350-1374534472.png)
@@ -1938,7 +1929,7 @@
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/tank/tank-00554-3329820097.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/tank/tank-00554-3329820097.png)
 
 
-<h1>TOWER</h1>
+<h1>TOWER [122]</h1>
 
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/tower/tower-00041-2349578718.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/tower/tower-00041-2349578718.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/tower/tower-00044-2349578721.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/tower/tower-00044-2349578721.png)
@@ -2064,7 +2055,7 @@
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/tower/tower-03875-4211797173.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/tower/tower-03875-4211797173.png)
 
 
-<h1>WOLF</h1>
+<h1>WOLF [138]</h1>
 
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/wolf/wolf-00014-4235927967.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/wolf/wolf-00014-4235927967.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/wolf/wolf-00070-1016037239.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/wolf/wolf-00070-1016037239.png)
@@ -2081,8 +2072,6 @@
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/wolf/wolf-00354-4211797172.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/wolf/wolf-00354-4211797172.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/wolf/wolf-00355-4211797173.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/wolf/wolf-00355-4211797173.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/wolf/wolf-00678-4211797156.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/wolf/wolf-00678-4211797156.png)
-[<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/wolf/wolf-00679-4211797157.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/wolf/wolf-00679-4211797157.png)
-[<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/wolf/wolf-00683-4211797161.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/wolf/wolf-00683-4211797161.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/wolf/wolf-00684-4211797162.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/wolf/wolf-00684-4211797162.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/wolf/wolf-00685-4211797163.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/wolf/wolf-00685-4211797163.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/wolf/wolf-00687-4211797165.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/wolf/wolf-00687-4211797165.png)
@@ -2100,7 +2089,6 @@
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/wolf/wolf-01025-4211797163.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/wolf/wolf-01025-4211797163.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/wolf/wolf-01026-4211797164.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/wolf/wolf-01026-4211797164.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/wolf/wolf-01029-4211797167.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/wolf/wolf-01029-4211797167.png)
-[<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/wolf/wolf-01030-4211797168.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/wolf/wolf-01030-4211797168.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/wolf/wolf-01031-4211797169.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/wolf/wolf-01031-4211797169.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/wolf/wolf-01032-4211797170.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/wolf/wolf-01032-4211797170.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/wolf/wolf-01034-4211797172.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/wolf/wolf-01034-4211797172.png)
@@ -2168,7 +2156,6 @@
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/wolf/wolf-02725-4211797163.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/wolf/wolf-02725-4211797163.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/wolf/wolf-02727-4211797165.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/wolf/wolf-02727-4211797165.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/wolf/wolf-02728-4211797166.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/wolf/wolf-02728-4211797166.png)
-[<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/wolf/wolf-02729-4211797167.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/wolf/wolf-02729-4211797167.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/wolf/wolf-02730-4211797168.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/wolf/wolf-02730-4211797168.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/wolf/wolf-02731-4211797169.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/wolf/wolf-02731-4211797169.png)
 [<img src="https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/wolf/wolf-02732-4211797170.png" width="128" height="128">](https://raw.githubusercontent.com/Amorano/BTEP/main/emblem/wolf/wolf-02732-4211797170.png)
