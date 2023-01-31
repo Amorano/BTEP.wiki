@@ -1,0 +1,28 @@
+PILOTS
+* [female](https://github.com/Amorano/BTEP/wiki/EMBLEM-female)
+* [male](https://github.com/Amorano/BTEP/wiki/EMBLEM-male)
+
+EMBLEMS
+* [bear](https://github.com/Amorano/BTEP/wiki/EMBLEM-bear)
+* [bullet](https://github.com/Amorano/BTEP/wiki/EMBLEM-bullet)
+* [cat](https://github.com/Amorano/BTEP/wiki/EMBLEM-cat)
+* [dinosaur](https://github.com/Amorano/BTEP/wiki/EMBLEM-dinosaur)
+* [dog](https://github.com/Amorano/BTEP/wiki/EMBLEM-dog)
+* [eagle](https://github.com/Amorano/BTEP/wiki/EMBLEM-eagle)
+* [eyeball](https://github.com/Amorano/BTEP/wiki/EMBLEM-eyeball)
+* [falcon](https://github.com/Amorano/BTEP/wiki/EMBLEM-falcon)
+* [fish](https://github.com/Amorano/BTEP/wiki/EMBLEM-fish)
+* [fox](https://github.com/Amorano/BTEP/wiki/EMBLEM-fox)
+* [leaf](https://github.com/Amorano/BTEP/wiki/EMBLEM-leaf)
+* [lion](https://github.com/Amorano/BTEP/wiki/EMBLEM-lion)
+* [mech](https://github.com/Amorano/BTEP/wiki/EMBLEM-mech)
+* [moon](https://github.com/Amorano/BTEP/wiki/EMBLEM-moon)
+* [mountain](https://github.com/Amorano/BTEP/wiki/EMBLEM-mountain)
+* [planet](https://github.com/Amorano/BTEP/wiki/EMBLEM-planet)
+* [ram](https://github.com/Amorano/BTEP/wiki/EMBLEM-ram)
+* [shark](https://github.com/Amorano/BTEP/wiki/EMBLEM-shark)
+* [skull](https://github.com/Amorano/BTEP/wiki/EMBLEM-skull)
+* [tank](https://github.com/Amorano/BTEP/wiki/EMBLEM-tank)
+* [tower](https://github.com/Amorano/BTEP/wiki/EMBLEM-tower)
+* [wolf](https://github.com/Amorano/BTEP/wiki/EMBLEM-wolf)
+
